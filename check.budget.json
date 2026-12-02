@@ -1,0 +1,246 @@
+{
+  "total": {
+    "raw-lengths": 0,
+    "raw-type": 0,
+    "raw-colors": 0,
+    "raw-radii": 0,
+    "restyled": 0,
+    "restyled-own": 0,
+    "bare-modifiers": 0,
+    "product-layer": 0,
+    "inline-styles": 0
+  },
+  "files": {
+    "404.html": {
+      "raw-lengths": 0,
+      "raw-type": 0,
+      "raw-colors": 0,
+      "raw-radii": 0,
+      "restyled": 0,
+      "restyled-own": 0,
+      "bare-modifiers": 0,
+      "product-layer": 0,
+      "inline-styles": 0
+    },
+    "about/index.html": {
+      "raw-lengths": 0,
+      "raw-type": 0,
+      "raw-colors": 0,
+      "raw-radii": 0,
+      "restyled": 0,
+      "restyled-own": 0,
+      "bare-modifiers": 0,
+      "product-layer": 0,
+      "inline-styles": 0
+    },
+    "assets/holos/holos-mark.js": {
+      "raw-lengths": 0,
+      "raw-type": 0,
+      "raw-colors": 0,
+      "raw-radii": 0,
+      "restyled": 0,
+      "restyled-own": 0,
+      "bare-modifiers": 0,
+      "product-layer": 0,
+      "inline-styles": 0
+    },
+    "chinese/index.html": {
+      "raw-lengths": 0,
+      "raw-type": 0,
+      "raw-colors": 0,
+      "raw-radii": 0,
+      "restyled": 0,
+      "restyled-own": 0,
+      "bare-modifiers": 0,
+      "product-layer": 0,
+      "inline-styles": 0
+    },
+    "french/index.html": {
+      "raw-lengths": 0,
+      "raw-type": 0,
+      "raw-colors": 0,
+      "raw-radii": 0,
+      "restyled": 0,
+      "restyled-own": 0,
+      "bare-modifiers": 0,
+      "product-layer": 0,
+      "inline-styles": 0
+    },
+    "german/index.html": {
+      "raw-lengths": 0,
+      "raw-type": 0,
+      "raw-colors": 0,
+      "raw-radii": 0,
+      "restyled": 0,
+      "restyled-own": 0,
+      "bare-modifiers": 0,
+      "product-layer": 0,
+      "inline-styles": 0
+    },
+    "global-spirituality/contact/index.html": {
+      "raw-lengths": 0,
+      "raw-type": 0,
+      "raw-colors": 0,
+      "raw-radii": 0,
+      "restyled": 0,
+      "restyled-own": 0,
+      "bare-modifiers": 0,
+      "product-layer": 0,
+      "inline-styles": 0
+    },
+    "gs.css": {
+      "raw-lengths": 0,
+      "raw-type": 0,
+      "raw-colors": 0,
+      "raw-radii": 0,
+      "restyled": 0,
+      "restyled-own": 0,
+      "bare-modifiers": 0,
+      "product-layer": 0,
+      "inline-styles": 0
+    },
+    "index.html": {
+      "raw-lengths": 0,
+      "raw-type": 0,
+      "raw-colors": 0,
+      "raw-radii": 0,
+      "restyled": 0,
+      "restyled-own": 0,
+      "bare-modifiers": 0,
+      "product-layer": 0,
+      "inline-styles": 0
+    },
+    "italian/index.html": {
+      "raw-lengths": 0,
+      "raw-type": 0,
+      "raw-colors": 0,
+      "raw-radii": 0,
+      "restyled": 0,
+      "restyled-own": 0,
+      "bare-modifiers": 0,
+      "product-layer": 0,
+      "inline-styles": 0
+    },
+    "main.js": {
+      "raw-lengths": 0,
+      "raw-type": 0,
+      "raw-colors": 0,
+      "raw-radii": 0,
+      "restyled": 0,
+      "restyled-own": 0,
+      "bare-modifiers": 0,
+      "product-layer": 0,
+      "inline-styles": 0
+    },
+    "site.css": {
+      "raw-lengths": 0,
+      "raw-type": 0,
+      "raw-colors": 0,
+      "raw-radii": 0,
+      "restyled": 0,
+      "restyled-own": 0,
+      "bare-modifiers": 0,
+      "product-layer": 0,
+      "inline-styles": 0
+    },
+    "spanish/index.html": {
+      "raw-lengths": 0,
+      "raw-type": 0,
+      "raw-colors": 0,
+      "raw-radii": 0,
+      "restyled": 0,
+      "restyled-own": 0,
+      "bare-modifiers": 0,
+      "product-layer": 0,
+      "inline-styles": 0
+    },
+    "statement/de/index.html": {
+      "raw-lengths": 0,
+      "raw-type": 0,
+      "raw-colors": 0,
+      "raw-radii": 0,
+      "restyled": 0,
+      "restyled-own": 0,
+      "bare-modifiers": 0,
+      "product-layer": 0,
+      "inline-styles": 0
+    },
+    "statement/es/index.html": {
+      "raw-lengths": 0,
+      "raw-type": 0,
+      "raw-colors": 0,
+      "raw-radii": 0,
+      "restyled": 0,
+      "restyled-own": 0,
+      "bare-modifiers": 0,
+      "product-layer": 0,
+      "inline-styles": 0
+    },
+    "statement/fr/index.html": {
+      "raw-lengths": 0,
+      "raw-type": 0,
+      "raw-colors": 0,
+      "raw-radii": 0,
+      "restyled": 0,
+      "restyled-own": 0,
+      "bare-modifiers": 0,
+      "product-layer": 0,
+      "inline-styles": 0
+    },
+    "statement/index.html": {
+      "raw-lengths": 0,
+      "raw-type": 0,
+      "raw-colors": 0,
+      "raw-radii": 0,
+      "restyled": 0,
+      "restyled-own": 0,
+      "bare-modifiers": 0,
+      "product-layer": 0,
+      "inline-styles": 0
+    },
+    "statement/it/index.html": {
+      "raw-lengths": 0,
+      "raw-type": 0,
+      "raw-colors": 0,
+      "raw-radii": 0,
+      "restyled": 0,
+      "restyled-own": 0,
+      "bare-modifiers": 0,
+      "product-layer": 0,
+      "inline-styles": 0
+    },
+    "statement/zh/index.html": {
+      "raw-lengths": 0,
+      "raw-type": 0,
+      "raw-colors": 0,
+      "raw-radii": 0,
+      "restyled": 0,
+      "restyled-own": 0,
+      "bare-modifiers": 0,
+      "product-layer": 0,
+      "inline-styles": 0
+    },
+    "supporters/index.html": {
+      "raw-lengths": 0,
+      "raw-type": 0,
+      "raw-colors": 0,
+      "raw-radii": 0,
+      "restyled": 0,
+      "restyled-own": 0,
+      "bare-modifiers": 0,
+      "product-layer": 0,
+      "inline-styles": 0
+    },
+    "videos/index.html": {
+      "raw-lengths": 0,
+      "raw-type": 0,
+      "raw-colors": 0,
+      "raw-radii": 0,
+      "restyled": 0,
+      "restyled-own": 0,
+      "bare-modifiers": 0,
+      "product-layer": 0,
+      "inline-styles": 0
+    }
+  }
+}

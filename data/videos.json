@@ -1,0 +1,285 @@
+{
+  "note": "Recovered from the Wayback Machine. 2014 Drupal list at ?q=videos had 3 pages of 5; pages 1-2 archived, page 3 never archived. 2016-2018 WordPress /videos/ page (Essential Grid) listed 11 of these; from 2019 on the grid rendered empty in every snapshot. No post dates were shown on the Drupal list or nodes; Vimeo feed node (?q=node/25) was created 2010-03-22. wp_grid_date_2016 is when each item was added to the 2016 WordPress grid, not the original publish date.",
+  "sources": {
+    "drupal_list_page1": "https://web.archive.org/web/20141207140736id_/http://www.global-spirituality.info/?q=videos",
+    "drupal_list_page2": "https://web.archive.org/web/20140822125659id_/http://www.global-spirituality.info/?q=videos&page=1",
+    "wordpress_grid_2018": "https://web.archive.org/web/20180830061739id_/http://global-spirituality.info/videos/",
+    "wordpress_2026": "https://web.archive.org/web/20260711144400id_/https://global-spirituality.info/videos/",
+    "vimeo_channel": "http://vimeo.com/globalspirit"
+  },
+  "videos": [
+    {
+      "title": "Why is global spirituality important? by Joan Halifax",
+      "speaker": "Joan Halifax",
+      "description": "For more information on the work of Roshi Joan Halifax visit upaya.org",
+      "body_paragraphs": [
+        "We spread the concept of global spirituality, a vision of deep respect for the essence of each other’s philosophical, religious or spiritual path that leads to a courageous commitment for the benefit of humanity and world community.",
+        "global-spirituality.info",
+        "For more information on the work of Roshi Joan Halifax visit upaya.org",
+        "Cast: Jeannine Brutschin"
+      ],
+      "cast": "Jeannine Brutschin",
+      "vimeo_id": "10759533",
+      "vimeo_url": "https://vimeo.com/10759533",
+      "learn_more_url": "https://www.upaya.org/",
+      "image_2016": "http://global-spirituality.info/wp-content/uploads/2016/10/Joan-Halifax.jpg",
+      "post_date": null,
+      "wp_grid_date_2016": "2016-10-14",
+      "drupal_node": 96,
+      "drupal_list_position": "?q=videos (page 1)",
+      "source": "https://web.archive.org/web/20120103055938id_/http://www.global-spirituality.info/?q=node/96",
+      "in_2016_wordpress_grid": true
+    },
+    {
+      "title": "Why is global spirituality a necessity? by Diane Musho Hamilton",
+      "speaker": "Diane Musho Hamilton",
+      "description": "For more information on Diane Hamilton's work visit dianemushohamilton.com",
+      "body_paragraphs": [
+        "We spread the concept of global spirituality, a vision of deep respect for the essence of each other’s philosophical, religious or spiritual path that leads to a courageous commitment for the benefit of humanity and world community.",
+        "global-spirituality.info",
+        "For more information on Diane Hamilton's work visit dianemushohamilton.com",
+        "Cast: Jeannine Brutschin"
+      ],
+      "cast": "Jeannine Brutschin",
+      "vimeo_id": "10520662",
+      "vimeo_url": "https://vimeo.com/10520662",
+      "learn_more_url": "http://www.dianemushohamilton.com/Home.html",
+      "image_2016": "http://global-spirituality.info/wp-content/uploads/2016/10/Diane-musho-hamilton.jpg",
+      "post_date": null,
+      "wp_grid_date_2016": "2016-10-19",
+      "drupal_node": 97,
+      "drupal_list_position": "?q=videos (page 1)",
+      "source": "https://web.archive.org/web/20111222021528id_/http://www.global-spirituality.info/?q=node/97",
+      "in_2016_wordpress_grid": true
+    },
+    {
+      "title": "Warum ist globale Spiritualität wichtig? Willigis Jäger",
+      "speaker": "Willigis Jäger",
+      "description": "Für weitere Informationen über die Arbeit von Willigis Jäger: willigis-jaeger.de",
+      "body_paragraphs": [
+        "We spread the concept of global spirituality, a vision of deep respect for the essence of each other’s philosophical, religious or spiritual path that leads to a courageous commitment for the benefit of humanity and world community.",
+        "global-spirituality.info",
+        "Für weitere Informationen über die Arbeit von Willigis Jäger: willigis-jaeger.de",
+        "Cast: Jeannine Brutschin"
+      ],
+      "cast": "Jeannine Brutschin",
+      "vimeo_id": "10520100",
+      "vimeo_url": "https://vimeo.com/10520100",
+      "learn_more_url": "http://www.willigis-jaeger.de/",
+      "image_2016": "http://global-spirituality.info/wp-content/uploads/2016/10/willigis-jager.jpg",
+      "post_date": null,
+      "wp_grid_date_2016": "2016-10-19",
+      "drupal_node": 98,
+      "drupal_list_position": "?q=videos (page 1)",
+      "source": "https://web.archive.org/web/20120106011256id_/http://www.global-spirituality.info/?q=node/98",
+      "in_2016_wordpress_grid": true
+    },
+    {
+      "title": "What is global spirituality? by Chameli Ardagh",
+      "speaker": "Chameli Ardagh",
+      "description": "For more information on Chameli Ardagh's work visit awakeningwomen.com",
+      "body_paragraphs": [
+        "We spread the concept of global spirituality, a vision of deep respect for the essence of each other’s philosophical, religious or spiritual path that leads to a courageous commitment for the benefit of humanity and world community.",
+        "global-spirituality.info",
+        "For more information on Chameli Ardagh's work visit awakeningwomen.com",
+        "Cast: Jeannine Brutschin"
+      ],
+      "cast": "Jeannine Brutschin",
+      "vimeo_id": "10173124",
+      "vimeo_url": "https://vimeo.com/10173124",
+      "learn_more_url": "http://www.awakeningwomen.com/",
+      "image_2016": "http://global-spirituality.info/wp-content/uploads/2016/10/Chameli.Ardagh.jpg",
+      "post_date": null,
+      "wp_grid_date_2016": "2016-10-19",
+      "drupal_node": 99,
+      "drupal_list_position": "?q=videos (page 1)",
+      "source": "https://web.archive.org/web/20120106011329id_/http://www.global-spirituality.info/?q=node/99",
+      "in_2016_wordpress_grid": true
+    },
+    {
+      "title": "What is global spirituality? by Awraham Soetendorp",
+      "speaker": "Awraham Soetendorp",
+      "description": "For more information on Rabbi Awraham Soetendorp's work visit soetendorpinstitute.org",
+      "body_paragraphs": [
+        "We spread the concept of global spirituality, a vision of deep respect for the essence of each other’s philosophical, religious or spiritual path that leads to a courageous commitment for the benefit of humanity and world community.",
+        "global-spirituality.info",
+        "For more information on Rabbi Awraham Soetendorp's work visit soetendorpinstitute.org",
+        "Cast: Jeannine Brutschin"
+      ],
+      "cast": "Jeannine Brutschin",
+      "vimeo_id": "10172722",
+      "vimeo_url": "https://vimeo.com/10172722",
+      "learn_more_url": "http://www.soetendorpinstitute.org/",
+      "image_2016": "http://global-spirituality.info/wp-content/uploads/2016/10/Awraham-Soetendorp.jpg",
+      "post_date": null,
+      "wp_grid_date_2016": "2016-10-19",
+      "drupal_node": 100,
+      "drupal_list_position": "?q=videos (page 1)",
+      "source": "https://web.archive.org/web/20120114192626id_/http://www.global-spirituality.info/?q=node/100",
+      "in_2016_wordpress_grid": true
+    },
+    {
+      "title": "What is global spirituality? by Hans Jecklin",
+      "speaker": "Hans Jecklin",
+      "description": "For more information on Hans Jecklin's work visit hansjecklin.ch",
+      "body_paragraphs": [
+        "We spread the concept of global spirituality, a vision of deep respect for the essence of each other’s philosophical, religious or spiritual path that leads to a courageous commitment for the benefit of humanity and world community.",
+        "global-spirituality.info",
+        "For more information on Hans Jecklin's work visit hansjecklin.ch",
+        "Cast: Jeannine Brutschin"
+      ],
+      "cast": "Jeannine Brutschin",
+      "vimeo_id": "10172480",
+      "vimeo_url": "https://vimeo.com/10172480",
+      "learn_more_url": "http://hansjecklin.ch/en/",
+      "image_2016": "http://global-spirituality.info/wp-content/uploads/2016/10/hans-jecklin.jpg",
+      "post_date": null,
+      "wp_grid_date_2016": "2016-10-14",
+      "drupal_node": 101,
+      "drupal_list_position": "?q=videos&page=1 (page 2)",
+      "source": "https://web.archive.org/web/20120104170557id_/http://www.global-spirituality.info/?q=node/101",
+      "in_2016_wordpress_grid": true
+    },
+    {
+      "title": "What is global spirituality? by Annette Kaiser",
+      "speaker": "Annette Kaiser",
+      "description": "For more information on Annette Kaiser's work visit villaunspunnen.ch",
+      "body_paragraphs": [
+        "We spread the concept of global spirituality, a vision of deep respect for the essence of each other’s philosophical, religious or spiritual path that leads to a courageous commitment for the benefit of humanity and world community.",
+        "global-spirituality.info",
+        "For more information on Annette Kaiser's work visit villaunspunnen.ch",
+        "Cast: Jeannine Brutschin"
+      ],
+      "cast": "Jeannine Brutschin",
+      "vimeo_id": "10172320",
+      "vimeo_url": "https://vimeo.com/10172320",
+      "learn_more_url": null,
+      "image_2016": null,
+      "post_date": null,
+      "wp_grid_date_2016": null,
+      "drupal_node": 102,
+      "drupal_list_position": "?q=videos&page=1 (page 2)",
+      "source": "https://web.archive.org/web/20120114190520id_/http://www.global-spirituality.info/?q=node/102",
+      "in_2016_wordpress_grid": false
+    },
+    {
+      "title": "How can we bring back ceremony into our lives? by Angaangaq",
+      "speaker": "Angaangaq",
+      "description": "For more information on Angaangaq's work visit icewisdom.com",
+      "body_paragraphs": [
+        "We spread the concept of global spirituality, a vision of deep respect for the essence of each other’s philosophical, religious or spiritual path that leads to a courageous commitment for the benefit of humanity and world community.",
+        "global-spirituality.info",
+        "For more information on Angaangaq's work visit icewisdom.com",
+        "Cast: Jeannine Brutschin"
+      ],
+      "cast": "Jeannine Brutschin",
+      "vimeo_id": "11130804",
+      "vimeo_url": "https://vimeo.com/11130804",
+      "learn_more_url": "http://icewisdom.com/",
+      "image_2016": "http://global-spirituality.info/wp-content/uploads/2016/10/Angaangaq.jpg",
+      "post_date": null,
+      "wp_grid_date_2016": "2016-10-14",
+      "drupal_node": 127,
+      "drupal_list_position": "?q=videos&page=1 (page 2)",
+      "source": "https://web.archive.org/web/20111218200516id_/http://www.global-spirituality.info/?q=node/127",
+      "in_2016_wordpress_grid": true
+    },
+    {
+      "title": "What does coming together mean? by Andrew Cohen",
+      "speaker": "Andrew Cohen",
+      "description": "For more information on Andrew Cohen's work visit andrewcohen.org",
+      "body_paragraphs": [
+        "We spread the concept of global spirituality, a vision of deep respect for the essence of each other’s philosophical, religious or spiritual path that leads to a courageous commitment for the benefit of humanity and world community.",
+        "global-spirituality.info",
+        "For more information on Andrew Cohen's work visit andrewcohen.org",
+        "Cast: Jeannine Brutschin"
+      ],
+      "cast": "Jeannine Brutschin",
+      "vimeo_id": "11290236",
+      "vimeo_url": "https://vimeo.com/11290236",
+      "learn_more_url": "http://www.andrewcohen.org/",
+      "image_2016": "http://global-spirituality.info/wp-content/uploads/2016/10/andrew-cohen.jpg",
+      "post_date": null,
+      "wp_grid_date_2016": "2016-10-19",
+      "drupal_node": 129,
+      "drupal_list_position": "?q=videos&page=1 (page 2)",
+      "source": "https://web.archive.org/web/20111222145734id_/http://www.global-spirituality.info/?q=node/129",
+      "in_2016_wordpress_grid": true
+    },
+    {
+      "title": "\"We need a contemporary wisdom tradition\" by Thomas Hübl",
+      "speaker": "Thomas Hübl",
+      "description": "For more information on Thomas Hübl's work visit thomashuebl.com",
+      "body_paragraphs": [
+        "We spread the concept of global spirituality, a vision of deep respect for the essence of each other’s philosophical, religious or spiritual path that leads to a courageous commitment for the benefit of humanity and world community.",
+        "global-spirituality.info",
+        "For more information on Thomas Hübl's work visit thomashuebl.com",
+        "Cast: Jeannine Brutschin"
+      ],
+      "cast": "Jeannine Brutschin",
+      "vimeo_id": "11800387",
+      "vimeo_url": "https://vimeo.com/11800387",
+      "learn_more_url": "http://www.thomashuebl.com/en/",
+      "image_2016": "http://global-spirituality.info/wp-content/uploads/2016/10/thomas-huebl.jpg",
+      "post_date": null,
+      "wp_grid_date_2016": "2016-10-19",
+      "drupal_node": 139,
+      "drupal_list_position": "?q=videos&page=1 (page 2)",
+      "source": "https://web.archive.org/web/20120106202047id_/http://www.global-spirituality.info/?q=node/139",
+      "in_2016_wordpress_grid": true
+    },
+    {
+      "title": "Was ist globale Spiritualität? Annette Kaiser",
+      "speaker": "Annette Kaiser",
+      "description": "Für mehr Informationen über die Arbeit von Annette Kaiser: villaunspunnen.ch",
+      "body_paragraphs": [
+        "Mehr zu globaler Spiritualität auf global-spirituality.info",
+        "Für mehr Informationen über die Arbeit von Annette Kaiser: villaunspunnen.ch",
+        "Cast: Jeannine Brutschin"
+      ],
+      "cast": "Jeannine Brutschin",
+      "vimeo_id": "12937029",
+      "vimeo_url": "https://vimeo.com/12937029",
+      "learn_more_url": "http://villaunspunnen.ch/",
+      "image_2016": "http://global-spirituality.info/wp-content/uploads/2016/10/Annette-Kaiser.jpg",
+      "post_date": null,
+      "wp_grid_date_2016": "2016-10-19",
+      "drupal_node": 147,
+      "drupal_list_position": "not seen in an archived list page (page 3, ?q=videos&page=2, was never archived); found as node",
+      "source": "https://web.archive.org/web/20120209021642id_/http://www.global-spirituality.info/?q=node/147",
+      "in_2016_wordpress_grid": true
+    },
+    {
+      "title": "\"Nature as door to global spirituality\" by Astrid Habiba Kreszmeier",
+      "speaker": "Astrid Habiba Kreszmeier",
+      "description": "For more information on Habiba's work visit terrasagrada.info",
+      "body_paragraphs": [
+        "We spread the concept of global spirituality, a vision of deep respect for the essence of each other’s philosophical, religious or spiritual path that leads to a courageous commitment for the benefit of humanity and world community.",
+        "global-spirituality.info",
+        "For more information on Habiba's work visit terrasagrada.info",
+        "Cast: Jeannine Brutschin"
+      ],
+      "cast": "Jeannine Brutschin",
+      "vimeo_id": "12954605",
+      "vimeo_url": "https://vimeo.com/12954605",
+      "learn_more_url": "http://www.terrasagrada.info/",
+      "image_2016": "http://global-spirituality.info/wp-content/uploads/2016/10/Astrid-Habiba-Kreszmeier.jpg",
+      "post_date": null,
+      "wp_grid_date_2016": "2016-10-14",
+      "drupal_node": 149,
+      "drupal_list_position": "not seen in an archived list page (page 3, ?q=videos&page=2, was never archived); found as node",
+      "source": "https://web.archive.org/web/20111221210605id_/http://www.global-spirituality.info/?q=node/149",
+      "in_2016_wordpress_grid": true
+    }
+  ],
+  "related_not_in_list": [
+    {
+      "title": "Ken Wilber on Divine Pride",
+      "speaker": "Ken Wilber",
+      "description": "A powerful message on trans-confessional spirituality that was filmed about a year ago at a live event at the Boulder Integral center.",
+      "link": "http://integrallife.com/integrallifepracticeblog/",
+      "note": "Sidebar block on the 2011-2014 Drupal site (node 153); links out to Integral Life, no embedded video ID.",
+      "source": "https://web.archive.org/web/20111201223609id_/http://www.global-spirituality.info/?q=node/153"
+    }
+  ]
+}

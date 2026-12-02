@@ -1,0 +1,42 @@
+/* ==========================================================================
+   Global Spirituality · product layer · on Trellis 0.11 (vendor/trellis, see SOURCE.txt)
+   Paper and ink, a serif to read in, a mono for labels. The seven doorway
+   colors come from the painted globe on theplacebetween.us, its sister site.
+   Knobs only, colors as seeds.
+   ========================================================================== */
+@layer trellis.product {
+  :root[data-product="gs"] {
+    /* ---- Type ------------------------------------------------------------ */
+    --font-sans: "Source Serif 4", Georgia, serif;
+    --font-serif: "Source Serif 4", Georgia, serif;
+    --font-mono: "IBM Plex Mono", ui-monospace, "Cascadia Mono", monospace;
+    --font-heading: var(--font-serif);
+    --fw-heading: 400;
+    --fw-label: 500;
+    --heading-tracking: -.015em;
+    --label-tracking: .12em;
+
+    /* ---- The ratio: a large, quiet H1 for the cover ---------------------- */
+    --h1-max: 6;
+    --body-max: 1.1875;
+    --lh-body: 1.55;
+    --rh-min: 1.333;  /* more step between headings in narrow boxes: cards, the gallery */
+
+    /* ---- Palette: deep water on warm paper. Seeds, in their light form --- */
+    --seed-accent: oklch(.48 .085 232);
+    --seed-neutral: oklch(.5 .012 80);
+    --day-depth: .018;
+
+    /* ---- The doorways: colors of our own -------------------------------- */
+    --seed-own-i: oklch(.5 .085 232);      /* I: deep water */
+    --seed-own-thou: oklch(.57 .15 35);    /* Thou: ember */
+    --seed-own-it: oklch(.74 .135 80);     /* It: ochre sun */
+    --seed-own-we: oklch(.5 .12 300);      /* We: violet */
+    --seed-own-here: oklch(.55 .1 155);    /* Here: moss */
+    --seed-own-body: oklch(.67 .095 2);    /* Body: rose */
+    --seed-own-making: oklch(.53 .14 266); /* Making: cobalt */
+
+    /* ---- Shape ----------------------------------------------------------- */
+    --shape-card: var(--r-1h);
+  }
+}
