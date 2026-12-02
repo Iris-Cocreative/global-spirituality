@@ -46,7 +46,7 @@ Preview: `py -m http.server 8871 --bind 127.0.0.1` here, open http://127.0.0.1:8
 
 - Repo: https://github.com/Iris-Cocreative/global-spirituality (public), Pages from `main` /, custom domain via `CNAME`. Push to `main` deploys.
 - DNS at Namecheap (BasicDNS): A `@` → 185.199.108.153, .109.153, .110.153, .111.153; CNAME `www` → `iris-cocreative.github.io.`. Was A `@` → 151.101.66.159 (Flywheel). A leftover TXT `domain-verification` record was left alone.
-- [ ] Enforce HTTPS once GitHub issues the certificate.
+- [x] HTTPS enforced 12/2 (Let's Encrypt via GitHub, expires 2027-03-02, renews itself). Had to remove and re-add the custom domain to start the certificate.
 - [ ] Delete the Flywheel site.
 - [ ] Google Search Console: verify the domain, submit `sitemap.xml`, request indexing of `/` and the six statement pages.
 
