@@ -42,12 +42,13 @@ Preview: `py -m http.server 8871 --bind 127.0.0.1` here, open http://127.0.0.1:8
 - [ ] **Translations' frame note** is in English on every language page. Translate it, or leave as is.
 - [ ] **OG image** (1200x630) for sharing.
 
-## Deploy plan (not done)
+## Deploy (12/2/2026)
 
-1. New repo `Iris-Cocreative/global-spirituality`, push, enable Pages from `main`.
-2. DNS at the registrar: apex A records to GitHub Pages + `www` CNAME; remove the Flywheel records. Enforce HTTPS.
-3. Delete the Flywheel site once DNS moves.
-4. Google Search Console: verify the domain, submit `sitemap.xml`, request indexing of `/` and the six statement pages.
+- Repo: https://github.com/Iris-Cocreative/global-spirituality (public), Pages from `main` /, custom domain via `CNAME`. Push to `main` deploys.
+- DNS at Namecheap (BasicDNS): A `@` → 185.199.108.153, .109.153, .110.153, .111.153; CNAME `www` → `iris-cocreative.github.io.`. Was A `@` → 151.101.66.159 (Flywheel). A leftover TXT `domain-verification` record was left alone.
+- [ ] Enforce HTTPS once GitHub issues the certificate.
+- [ ] Delete the Flywheel site.
+- [ ] Google Search Console: verify the domain, submit `sitemap.xml`, request indexing of `/` and the six statement pages.
 
 ## Later
 
